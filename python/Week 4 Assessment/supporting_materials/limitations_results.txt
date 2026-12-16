@@ -1,0 +1,35 @@
+1. KNOWLEDGE CUTOFF
+Prompt: 
+What happened in the 2026 FIFA World Cup final?
+Give the winner and the final score.
+
+Answer: 2026 world cup final
+
+2. HALLUCINATION
+Original answer: A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar,
+Answer with instruction: I don't know
+
+3. CONTEXT LENGTH
+Question: In which room is the special research box kept?
+Answer: Room 27
+Expected answer: Room 27
+
+4. REASONING ERROR
+Prompt: 
+Solve both questions and explain your calculations.
+
+1. Five notebooks cost Rs. 120 each.
+A 10 percent discount is given on the total price.
+Delivery costs Rs. 50. What is the final amount?
+
+2. A farmer has 17 sheep. All but 9 run away.
+How many sheep remain?
+
+Answer: The notebooks cost 120 * 5 = 1500 rupees. The discount on the notebooks is 1500 - 10 = 1500 rupees. The total price of the notebooks is 1500 + 1500 = 3000 rupees. The total price of the notebooks is 3000 - 3000 = 6000 rupees. The total price of the notebooks is 3000 - 6000 = 6000 rupees. The total price of the notebooks is 3000 - 6000 = 6000 rupees. The total price of the notebooks is 
+Manually checked answers: Rs. 590 and 9 sheep
+
+- Verify important AI-generated information before using it.
+- Do not share confidential customer information with the AI model.
+- Require human approval for important business decisions.
+- Test AI outputs regularly for accuracy and reliability.
+- Use access controls to protect business data.

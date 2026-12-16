@@ -1,0 +1,8 @@
+TEMPERATURE 0
+Answer: A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar,
+
+TEMPERATURE 1.0
+Answer: A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar, A. Kumar,
+
+COMPARISON
+Both temperature settings produced the same answer.
