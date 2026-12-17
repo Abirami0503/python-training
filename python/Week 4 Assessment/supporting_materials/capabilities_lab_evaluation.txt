@@ -1,0 +1,6 @@
+Best performing task: Classification
+Worst performing task: code generation
+  Classification performed best because it correctly identified the feedback as negative.
+Summarisation produced a short answer but missed important information.
+Information extraction returned only the name instead of all three details.
+Translation and code generation did not produce the expected outputs.

@@ -4,3 +4,7 @@ __pycache__/
 *.log
 .pytest_cache/
 .coverage
+.env.*
+!.env.example
+resumes/
+*.gz

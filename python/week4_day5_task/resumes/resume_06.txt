@@ -1,0 +1,16 @@
+Name: Krishna
+
+Email: divya@example.com
+
+Phone: 9876543215
+
+Education: B.Tech Artificial Intelligence
+
+Skills: Python, Machine Learning, Deep Learning, TensorFlow
+
+Experience: 1.5 years
+
+Strengths: Critical thinking, research,
+problem solving.
+
+Career Objective: To work as a Machine Learning Engineer.

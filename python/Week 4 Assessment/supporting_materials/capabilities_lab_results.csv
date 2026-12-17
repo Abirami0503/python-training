@@ -1,0 +1,28 @@
+Task,Prompt,Answer,Rating,Improvement,Tokens,Time
+Summarisation,"
+Summarize this text in two sentences:
+
+Solar energy is a renewable source of energy.
+It reduces electricity bills and causes less pollution.
+Solar panels convert sunlight into electricity.
+",Solar energy is a renewable source of energy.,2,Include all important points in the summary,49,1.62
+Classification,"
+Classify this customer feedback as Positive, Negative or Neutral:
+
+The mobile phone has a good camera, but its battery life is poor.
+",Negative,4,Mention both the positive and negative points in the feedback.,35,0.5
+Information Extraction,"
+Extract the name, age and city from this text:
+
+My name is Rahul. I am 25 years old and I live in Chennai.
+",Rahul,1,"Extract the name, age and city.",33,0.56
+Translation,"
+Translate this English sentence into Tamil:
+
+The sun rises in the east.
+",   .,1,generate the complete tamil translation,21,1.59
+Code Generation,"
+Write a simple Python program to add two numbers.
+The program should take two numbers as input and print their sum.
+Return only the Python code.
+",a=0 b=0 for i in range(len(a)): if a[i]%2==0: a[i]=a[i+1]//2 else: a[i]=a[i+1]//2 print(sum(a)),1,generate a correct python program that takes two numbers as input and print their sum ,102,7.33

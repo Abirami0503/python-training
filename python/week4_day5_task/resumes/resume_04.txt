@@ -1,0 +1,16 @@
+Name: Sneha
+
+Email: sneha@example.com
+
+Phone: 9876543213
+
+Education: B.E. Electronics and Communication
+
+Skills: C, Python, Embedded Systems, SQL
+
+Experience: 3 years
+
+Strengths: Leadership, problem solving,
+time management.
+
+Career Objective: To work as an Embedded Software Engineer.

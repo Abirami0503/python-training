@@ -1,0 +1,16 @@
+Name: Karthik
+
+Email: karthik@example.com
+
+Phone: 9876543214
+
+Education: B.Sc. Computer Science
+
+Skills: Python, Django, HTML, CSS, MySQL
+
+Experience: 6 months
+
+Strengths: Creativity, teamwork,
+communication.
+
+Career Objective: To work as a Junior Python Developer.

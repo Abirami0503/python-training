@@ -1,0 +1,16 @@
+Name: Meena
+
+Email: meena@example.com
+
+Phone: 9876543216
+
+Education: B.Com Computer Applications
+
+Skills: Excel, SQL, Python, Data Analysis
+
+Experience: 2 years
+
+Strengths: Attention to detail, communication,
+organization.
+
+Career Objective: To work as a Data Analyst.

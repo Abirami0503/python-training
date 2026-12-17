@@ -1,0 +1,16 @@
+Name: Vikram
+
+Email: vikram@example.com
+
+Phone: 9876543217
+
+Education: B.E. Mechanical Engineering
+
+Skills: Python, AutoCAD, SQL, Data Visualization
+
+Experience: 4 years
+
+Strengths: Project management, teamwork,
+leadership.
+
+Career Objective: To work as a Technical Data Analyst.
