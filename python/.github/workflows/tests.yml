@@ -1,0 +1,26 @@
+name: Run Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install pytest pytest-cov fastapi httpx
+
+      - name: Run tests
+        run: |
+          python -m pytest week5_day4_tasks/week5_day4_task4.py --cov=week5_day4_tasks.week5_day4_task3 --cov-report=term-missing
